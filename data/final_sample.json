@@ -1,0 +1,11 @@
+{
+    "sample_id": "BIO-003",
+    "sample_type": "Monoclonal Antibody",
+    "project": "mAb Purification",
+    "collection_date": "2026-12-08",
+    "status": "Processed",
+    "storage_temperature_c": 4,
+    "concentration_mg_ml": 8,
+    "volume_ml": 20,
+    "notes": "Synthetic post-purification sample"
+}
