@@ -1,6 +1,12 @@
 
 # BioTrack MCP
 
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![MCP](https://img.shields.io/badge/MCP-Enabled-purple)
+![Tests](https://img.shields.io/badge/Tests-42%20passed-brightgreen)
+![Database](https://img.shields.io/badge/Database-SQLite-blue)
+
+
 A locally hosted, Model Context Protocol (MCP)-enabled
 biomedical sample management and computational toolkit
 for biotechnology and biopharmaceutical research.
@@ -65,7 +71,7 @@ flowchart TD
 Clone the repository and navigate to its root directory.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/geraraguque12-sys/biotrack-mcp.git
 cd biotrack-mcp
 uv sync --locked
 ```
